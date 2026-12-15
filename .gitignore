@@ -1,0 +1,9 @@
+# Python environment
+venv/
+__pycache__/
+
+# Large data file (download it from Kaggle instead)
+dataset.csv
+
+# Trained models (can be recreated by running the scripts)
+*.joblib

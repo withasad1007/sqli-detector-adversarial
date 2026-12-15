@@ -1,0 +1,5 @@
+Version,Clean accuracy %,False alarms,Missed attacks
+A. Original model,99.5,3,28
+B. + Normalization,99.54,3,25
+C. + Adversarial training,99.71,3,15
+D. Both defences,99.69,4,15

@@ -1,0 +1,8 @@
+Evasion rate % (lower is better),A. Original model,B. + Normalization,C. + Adversarial training,D. Both defences
+Random case,1.2,1.1,0.7,0.7
+Comments instead of spaces,82.9,1.1,0.5,0.7
+URL encoding,99.5,1.1,0.7,0.7
+HTML-encoded quotes,4.1,1.1,0.6,0.7
+Tabs/newlines instead of spaces,12.7,1.1,0.6,0.7
+MySQL versioned comments,1.3,1.1,0.5,0.7
+Random case + comments,82.9,1.1,0.5,0.7

@@ -1,0 +1,8 @@
+Trick,Slipped through,Evasion rate %,Avg attack score
+URL encoding,2237,99.5,0.327
+Comments instead of spaces,1858,82.7,0.433
+Random case + comments,1858,82.7,0.433
+Tabs/newlines instead of spaces,234,10.4,0.777
+HTML-encoded quotes,66,2.9,0.916
+Random case,0,0.0,0.965
+MySQL versioned comments,1,0.0,0.935
